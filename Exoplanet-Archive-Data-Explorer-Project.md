@@ -1,3 +1,3 @@
 # Deliverables
-## Written Report Link: [Here](https://buckeyemailosu-my.sharepoint.com/:w:/g/personal/smallwood_122_buckeyemail_osu_edu/EYRfNAOLy9FPgYTrHv6_6r4Bn6SKysLkMCvhGFPMVBVsMw?e=1Vd8cZ) 
-## PowerPoint Link: [Here](https://buckeyemailosu-my.sharepoint.com/:p:/g/personal/smallwood_122_buckeyemail_osu_edu/EfQoeg3Y1kNGsH2D9vjTb0kBO10UioEmY-HXxKDsEaBy2A?e=22qA5B)
+## Written Report Link: [Here](https://docs.google.com/document/d/1JGr_FVQ-SjOSCFmIbyoYQ3gEueGbL8zh-yU4IhSUrQM/edit?usp=sharing) 
+## Slides Link: [Here](https://docs.google.com/presentation/d/1JWbJpVqUkEM0FA3aZMHQojLryD2VL4F5wG8s9Ol4zU4/edit?usp=sharing)
